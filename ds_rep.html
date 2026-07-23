@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DS Representation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <aside id="sidebar">
+    <h1><center>Data Structure Representation</center></h1>
+    <div id="menu">
+
+    <button id="arrayBtn">Array</button>
+    <button id="stackBtn">Stack</button>
+    <button id="queueBtn">Queue</button>
+
+    </div>
+</aside>
+<main id="mainContent">
+<div id="arraySection" style = "display: none;">
+    <label for="arrayElement">Enter element: </label>
+    <input type="text" id="arrayElement">
+    
+    <button type="submit" id="Push">Push</button>
+    <button type="submit" id="Pop">Pop</button>
+
+    <div id ="postArrContainer" style = "display:none;">
+        <br><br>
+        <label> Enter Element:</label>
+        <input type="text" id="insertElement">
+        <label>Enter Index Element: </label>
+        <input type="number" id="insertIndex">
+
+        <button id="Insert">Insert at index </button>
+
+        <br><br>
+        <label> Enter Updated Element:</label>
+        <input type="text" id="updateElement">
+        <label>Enter Index Element: </label>
+        <input type="number" id="updateIndex">
+
+        <button id="Update">Update Element </button>
+
+        <br><br>
+        <label>Enter Index Element to delete: </label>
+        <input type="number" id="deleteIndex">
+
+        <button id="Delete">Delete Element </button>
+
+        <br><br>
+        <label> Search Element: </label>
+        <input type="text" id="searchElement">
+        <button id="Search"> Search Element </button>
+        <button id="Clear">Clear Highlight</button>
+    </div>
+
+    <div id="arrayContainer"></div>
+    </div>
+
+<div id="stackSection" style="display:none;">
+    <label for="stackElement">Enter element: </label>
+    <input type="text" id="stackElement">
+    
+    <button type="submit" id="stackPush">Push</button>
+    <button type="submit" id="stackPop">Pop</button>
+
+    <div id="stackContainer"></div>
+
+
+</div>
+
+<div id="queueSection" style="display:none">
+    <label for="queueElement">Enter element: </label>
+    <input type="text" id="queueElement">
+    
+    <button type="submit" id="enqueue">Enqueue</button>
+    <button type="submit" id="dequeue">Dequeue</button>
+
+    <div id="queueContainer"></div>
+</div>
+</main>
+
+<script src="main.js"></script>
+<script src="array.js"></script>
+<script src="stack.js"></script>
+<script src="queue.js"></script>
+
+</body>
+</html>
